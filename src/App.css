@@ -1,0 +1,20 @@
+/* --- 1. Overall Application Container --- */
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; 
+  background-color: #f0f0f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* --- 2. Main Content Area (Where the Routes Render) --- */
+.app-content {
+  flex-grow: 1; 
+  max-width: 1400px;
+  width: 90%;
+  margin: 20px auto; 
+  padding: 20px;
+  background-color: white; 
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}

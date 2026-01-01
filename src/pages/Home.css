@@ -1,0 +1,53 @@
+/* --- Home Page Container Styles --- */
+.home-page {
+  max-width: 1400px; 
+  margin: 0 auto; 
+  padding: 20px;
+  min-height: 80vh; 
+}
+
+/* --- Page Title Styles --- */
+.page-title {
+  text-align: center;
+  font-size: 2.5em;
+  color: #1a1a1a;
+  margin-bottom: 30px;
+  border-bottom: 3px solid #007bff; 
+  display: inline-block; 
+  padding-bottom: 5px;
+}
+
+/* --- Status Message Styles --- */
+.status-message {
+  padding: 15px;
+  border-radius: 5px;
+  text-align: center;
+  font-size: 1.1em;
+  margin: 20px 0;
+}
+
+.loading {
+  background-color: #e9ecef;
+  color: #333;
+}
+
+.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* --- Product List Container Layout --- */
+.product-list-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+  gap: 30px; 
+  padding: 10px 0;
+}
+
+@media (max-width: 650px) {
+  .product-list-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}

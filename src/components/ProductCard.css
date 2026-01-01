@@ -1,0 +1,128 @@
+/* CSS for the container holding all product cards (e.g., in ProductList.css) */
+.product-card-container {
+  display: flex; 
+  flex-wrap: wrap; 
+  justify-content: center; 
+  gap: 20px; 
+  padding: 20px;
+}
+
+/* --- Card Container Styles --- */
+.product-card {
+  min-width: 250px; 
+  max-width: 300px; 
+  width: calc(100% / 4 - 20px); 
+  display: flex; 
+  flex-direction: column; 
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  background-color: white;
+}
+
+/* Hover Effect */
+.product-card:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Image Styles --- */
+.card-image-container {
+  width: 100%;
+  height: 200px; 
+  overflow: hidden;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* show full image without cropping */
+  background-color: #f8f8f8;
+  padding: 10px;
+}
+
+
+/* --- Content Area Styles --- */
+.card-content {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; 
+}
+
+.product-name {
+  font-size: 1.5em;
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.product-description {
+  font-size: 0.9em;
+  color: #666;
+  flex-grow: 1; 
+}
+
+/* --- Footer (Price and Button) Styles --- */
+.card-footer {
+  margin-top: 15px;
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+}
+
+.product-price {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #007bff; 
+}
+
+.add-to-cart-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+  transition: all 0.2s ease;
+}
+
+/* Tablet View (Screens smaller than 900px) */
+@media (max-width: 900px) {
+  .product-card {
+    /* Try to fit 3 cards per row */
+    width: calc(100% / 3 - 20px); 
+    min-width: 280px;
+  }
+}
+
+/* Mobile View (Screens smaller than 600px) */
+@media (max-width: 600px) {
+  .product-list-container {
+    /* For smaller screens, reduce gap */
+    gap: 15px; 
+  }
+  
+  .product-card {
+    /* Fit 2 cards per row */
+    width: calc(50% - 10px); 
+    max-width: none; /* Let the card take its calculated space */
+  }
+}
+
+/* Very Small Mobile View (Screens smaller than 400px) */
+@media (max-width: 400px) {
+  .product-card {
+    /* Fit 1 card per row */
+    width: 100%; 
+    max-width: 100%;
+  }
+}

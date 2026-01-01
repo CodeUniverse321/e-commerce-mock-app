@@ -1,0 +1,56 @@
+/* --- Header Container Styles --- */
+.header {
+  background-color: #333; 
+  color: white; 
+  padding: 10px 20px;
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+}
+
+/* --- Title Styles --- */
+.header-title {
+  margin: 0; 
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+/* --- Navigation List Styles (ul) --- */
+.nav-list {
+  list-style: none; 
+  padding: 0;
+  margin: 0;
+  display: flex; 
+  gap: 20px;
+}
+
+/* --- Navigation Link Styles (a) --- */
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 5px 0; 
+  position: relative; 
+}
+
+/* 1. Create the Underline Element */
+.nav-link::after {
+  content: ''; 
+  position: absolute; 
+  bottom: 0; 
+  left: 0; 
+  width: 0; 
+  height: 2px; 
+  background-color: #ffa500; /
+}
+
+/* 2. Reveal the Underline on Hover */
+.nav-link:hover::after {
+    width: 100%; 
+    transition: width 0.4s ease-out; 
+}
+
+/* Optional: Keep the link color transition */
+.nav-link:hover {
+  color: #ffa500; 
+}
